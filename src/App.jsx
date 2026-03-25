@@ -63,11 +63,10 @@ const App = () => {
                     smooth={true}
                     duration={600}
                     onClick={() => setActive(nav)}
-                    className={`capitalize cursor-pointer transition-colors duration-200 ${
-                      active === nav
-                        ? "text-blue-400"
-                        : "text-gray-400 hover:text-blue-400"
-                    }`}
+                    className={`capitalize cursor-pointer transition-colors duration-200 ${active === nav
+                      ? "text-blue-400"
+                      : "text-gray-400 hover:text-blue-400"
+                      }`}
                   >
                     {nav}
                   </Link>
@@ -293,23 +292,28 @@ const App = () => {
             </p>
 
             <div className="flex gap-3 mt-4">
-              <a
+              <a target="_blank"
                 className="btn btn-outline btn-success "
                 href="https://library-managment-th.netlify.app/"
               >
                 View Live
               </a>
 
-              <a
+              <a target="_blank"
                 className="btn btn-outline btn-info"
-                href="https://library-managment-th.netlify.app/"
+                href="https://github.com/touhidhasan8/Library-Management-System"
               >
                 Github
               </a>
             </div>
           </div>
-{/* Project-2 */}
-          <div className="border rounded-2xl p-5  border-white/10 hover:border-blue-500/50  transition-transform duration-300  hover:-translate-y-2">
+          {/* Project-2 */}
+
+
+
+
+
+          {/*           <div className="border rounded-2xl p-5  border-white/10 hover:border-blue-500/50  transition-transform duration-300  hover:-translate-y-2">
             <div className="overflow-hidden rounded-xl">
               <img
                 className="w-full h-auto transition-transform duration-300 hover:scale-105"
@@ -341,6 +345,18 @@ const App = () => {
                 Github
               </a>
             </div>
+          </div> */}
+
+          <div className="border rounded-2xl p-5  border-white/10 hover:border-blue-500/50  transition-transform duration-300  hover:-translate-y-2">
+            <div className="overflow-hidden rounded-xl"></div>
+
+            <h2 className="text-xl font-semibold mt-4"></h2>
+
+            <p className="text-gray-500 text-sm  flex justify-center md:mt-38">
+              Coming Soon 🚀 ---
+            </p>
+
+            <div className="flex gap-3 mt-4"></div>
           </div>
 
           {/* Project-3 */}
