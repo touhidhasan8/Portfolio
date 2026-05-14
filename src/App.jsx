@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 import { Link } from "react-scroll";
 import { FaFacebook, FaInstagramSquare, FaLinkedin } from "react-icons/fa";
 import { useState } from "react";
-// import { nav } from "framer-motion/client";
+
 
 const fadeUp = {
   initial: { opacity: 0, y: 40 },
@@ -243,7 +243,7 @@ const App = () => {
             whileHover={{ scale: 1.02 }}
             className="bg-white/5 border border-white/10 hover:border-purple-500/50 p-8 rounded-2xl transition-colors duration-300"
           >
-            <h3 className="text-purple-400 font-semibold text-xl mb-6 flex items-center gap-2">
+            <h3 className="text-blue-400 font-semibold text-xl mb-6 flex items-center gap-2">
               <span>🛠️</span> Tools & Platforms
             </h3>
             <div className="flex flex-col gap-4">
@@ -312,52 +312,40 @@ const App = () => {
 
 
 
-
-          {/*           <div className="border rounded-2xl p-5  border-white/10 hover:border-blue-500/50  transition-transform duration-300  hover:-translate-y-2">
+          <div className="border rounded-2xl p-5  border-white/10 hover:border-blue-500/50  transition-transform duration-300  hover:-translate-y-2">
             <div className="overflow-hidden rounded-xl">
               <img
                 className="w-full h-auto transition-transform duration-300 hover:scale-105"
-                src="./payoo-Bank.png"
-                alt="payoo-Bank"
+                src="./T-News.png"
+                alt="T-News"
               />
             </div>
 
-            <h2 className="text-xl font-semibold mt-4">Payoo Bank</h2>
+            <h2 className="text-xl font-semibold mt-4">T-News</h2>
 
             <p className="text-gray-500 text-sm mt-2">
-              A web app to manage users, accounts, transactions, deposits,
-              withdrawals, and digital payments securely in an online banking
-              system.
+              T-News is a modern news web application that allows users to easily access the latest and most reliable news across different categories. It is designed to be fast, user-friendly, and responsive, providing real-time updates so readers can stay informed about important events anytime, anywhere.
+
             </p>
 
             <div className="flex gap-3 mt-4">
-              <a
+              <a target="_blank"
                 className="btn btn-outline btn-success"
-                href="https://touhidhasan8.github.io/Payoo-Bank-/"
+                href="https://news-navy-mu.vercel.app/"
               >
                 View Live
               </a>
 
               <a
                 className="btn btn-outline btn-info"
-                href="https://github.com/touhidhasan8/Payoo-Bank-"
+                href="https://github.com/touhidhasan8/News"
               >
                 Github
               </a>
             </div>
-          </div> */}
-
-          <div className="border rounded-2xl p-5  border-white/10 hover:border-blue-500/50  transition-transform duration-300  hover:-translate-y-2">
-            <div className="overflow-hidden rounded-xl"></div>
-
-            <h2 className="text-xl font-semibold mt-4"></h2>
-
-            <p className="text-gray-500 text-sm  flex justify-center md:mt-38">
-              Coming Soon 🚀 ---
-            </p>
-
-            <div className="flex gap-3 mt-4"></div>
           </div>
+
+
 
           {/* Project-3 */}
           <div className="border rounded-2xl p-5  border-white/10 hover:border-blue-500/50  transition-transform duration-300  hover:-translate-y-2">
