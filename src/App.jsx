@@ -197,7 +197,7 @@ const App = () => {
             </h3>
             <p className="text-gray-300">Programming Hero — Batch 13</p>
             <p className="text-sm text-gray-400 mt-2">Full-Stack Development</p>
-            <p className="text-sm text-gray-400 mt-2">Running </p>
+            <p className="text-sm text-gray-400 mt-2">Ongoing </p>
           </div>
         </div>
       </motion.section>
